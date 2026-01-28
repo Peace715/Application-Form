@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - ALT School</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+<header>
+    <h1>Welcome to My ALT SCHOOL Page</h1>
+    <button id="mode-toggle">🌙</button>
+</header>
+
+<nav>
+    <a href="form.html">Go to Application Form</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p><strong>Name:</strong> OTOIDE PEACE</p>
+    <p><strong>ALT SCHOOL ID:</strong> ALT/SOE/024/2975</p>
+    <p><strong>Biography:</strong> I am passionate about learning web development, helping people solve problems using technology, and growing as a software engineer.</p>
+    <p><strong>Why I Joined:</strong> I joined ALT School to enhance my skills and become industry-ready.</p>
+    <p><strong>Goals:</strong> My goal is to specialize in backend development and build user-friendly applications.</p>
+</section>
+
+<div class="top-link">
+    <a href="#top">Back to Top ↑</a>
+</div>
+
+<footer>
+    <p>Address: Oke Ira, Oko Afor, Badagry Express Way</p>
+    <p>&copy; 2025 OTOIDE PEACE. All rights reserved.</p>
+</footer>
+
+<script>
+const toggle = document.getElementById('mode-toggle');
+toggle.addEventListener('click', () => {
+    document.body.classList.toggle('dark-mode');
+    if (document.body.classList.contains('dark-mode')) {
+        toggle.textContent = '☀️';
+    } else {
+        toggle.textContent = '🌙';
+    }
+});
+</script>
+
+</body>
+</html>
